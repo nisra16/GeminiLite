@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "33171540236",
+    "project_id": "geminilite-502b9",
+    "storage_bucket": "geminilite-502b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:33171540236:android:7b785a461823144a27a129",
+        "android_client_info": {
+          "package_name": "com.company.GeminiLite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRnagrByAOCmL0lxU13aCub7JZqxOlSbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
